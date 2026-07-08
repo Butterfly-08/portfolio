@@ -1,0 +1,95 @@
+.devil-portrait-wrapper {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 980px) {
+  .devil-portrait-wrapper {
+    width: 400px;
+    height: 400px;
+  }
+}
+
+.devil-portrait-glow-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 90%;
+  height: 90%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--grad-fire);
+  filter: blur(25px);
+  animation: pulseGlow 4.5s ease-in-out infinite;
+  z-index: 0;
+}
+
+.devil-portrait-frame {
+  position: relative;
+  width: 85%;
+  height: 85%;
+  border-radius: 50%;
+  background: var(--void-raised);
+  border: 2px solid var(--ember);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: floatFrame 6s ease-in-out infinite;
+  z-index: 1;
+  box-shadow:
+    inset 0 0 20px rgba(0, 0, 0, 0.8),
+    0 0 30px rgba(255, 122, 61, 0.5),
+    0 10px 40px rgba(0, 0, 0, 0.9);
+}
+
+.devil-mark-svg {
+  width: 60%;
+  height: 60%;
+  color: var(--bone-dim);
+}
+
+.devil-eye {
+  animation: eyeGlow 3.2s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(0.95);
+    opacity: 0.6;
+  }
+
+  50% {
+    transform: translate(-50%, -50%) scale(1.08);
+    opacity: 0.95;
+  }
+}
+
+@keyframes floatFrame {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes eyeGlow {
+
+  0%,
+  100% {
+    stroke: var(--crimson);
+  }
+
+  50% {
+    stroke: var(--ember);
+  }
+}
