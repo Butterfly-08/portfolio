@@ -156,7 +156,7 @@ function App() {
                   A logic application managing tweet limits and subscription gateways for exclusive timed access.
                 </div>
                 <div className="project-links">
-                  <a href="https://github.com/Butterfly-08/tweetbox-subscription" target="_blank" rel="noreferrer" className="link-button">VIEW SOURCE</a>
+                  <a href="github.com/Butterfly-08/twitter-subscription" target="_blank" rel="noreferrer" className="link-button">VIEW SOURCE</a>
                 </div>
               </ElectricBorder>
 
